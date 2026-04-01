@@ -103,7 +103,7 @@ class BaseService implements ServiceInterface
             $params = ['merchantId' => $this->client->getConfig()->getMerchantId()] + $params;
         }
         if (empty($params['timeStamp'])) {
-            $params['timeStamp'] = date('YmdHms');
+            $params['timeStamp'] = date('YmdHis');
         }
 
         return $params;

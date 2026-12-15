@@ -131,3 +131,9 @@ $openOrderResponse = $nuvei->getPaymentService()->openOrder([
 
 print_r($openOrderResponse);
 ```
+
+## Running tests
+The tests call the Nuvei sandbox API. Put your own sandbox credentials in `tests/config.ini` (do not commit them), then run:
+```
+vendor/bin/phpunit
+```
